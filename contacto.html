@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacto, MJ</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body data-page="contacto">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs><pattern id="mesh" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 0L7 7M7 0L0 7" stroke="#A2777B" stroke-width=".6"/></pattern></defs>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.5-7 8-7s7 2.5 8 7"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+<symbol id="i-in" viewBox="0 0 24 24"><text x="12" y="17.5" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-weight="700" fill="currentColor" stroke="none">in</text></symbol>
+<symbol id="i-be" viewBox="0 0 24 24"><text x="12" y="16.5" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="13" font-weight="900" fill="currentColor" stroke="none" letter-spacing="-.4">Bē</text></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="i-cam" viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 20l1.6-4.2A8 8 0 1 1 8.8 19z"/><path d="M9 10.5c.5 2 2 3.6 4.5 4"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l12 7-12 7z" fill="currentColor"/></symbol>
+<symbol id="i-l" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="i-r" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-panda" viewBox="0 0 24 24"><circle cx="5.5" cy="5.5" r="3.4" fill="#000000"/><circle cx="18.5" cy="5.5" r="3.4" fill="#000000"/><circle cx="12" cy="13" r="9" fill="#FCEEEC" stroke="#000000" stroke-width="1.5"/><ellipse cx="8.4" cy="12.4" rx="2.3" ry="3" fill="#000000" transform="rotate(-25 8.4 12.4)"/><ellipse cx="15.6" cy="12.4" rx="2.3" ry="3" fill="#000000" transform="rotate(25 15.6 12.4)"/><circle cx="8.9" cy="11.8" r=".9" fill="#FCEEEC"/><circle cx="15.1" cy="11.8" r=".9" fill="#FCEEEC"/><ellipse cx="12" cy="16.6" rx="1.6" ry="1.1" fill="#000000"/></symbol>
+</svg>
+<a class="back" id="back" href="index.html" data-parent="index.html"><svg class="i"><use href="#i-l"/></svg>Volver</a>
+<main>
+<section id="contacto">
+  <div class="contact">
+    <div class="fcard rv" id="fcard">
+      <form id="form" novalidate>
+        <h2>¡Siempre dispuesta a trabajar!<br>Pongámonos en contacto</h2>
+        <div class="fld"><label for="f-name"><svg class="pd"><use href="#i-panda"/></svg>Nombre</label><input id="f-name" name="nombre" autocomplete="name"><p class="err" aria-live="polite"></p></div>
+        <div class="fld"><label for="f-phone"><svg class="pd"><use href="#i-panda"/></svg>Número de contacto</label><input id="f-phone" name="telefono" type="tel" autocomplete="tel" inputmode="tel"><p class="err" aria-live="polite"></p></div>
+        <div class="fld"><label for="f-msg"><svg class="pd"><use href="#i-panda"/></svg>Cuéntame qué puedo hacer por ti</label><textarea id="f-msg" name="mensaje"></textarea><p class="err" aria-live="polite"></p></div>
+        <button class="btn" type="submit">Enviar mensaje<svg class="i"><use href="#i-r"/></svg></button>
+      </form>
+      <div class="ok" id="ok" aria-live="polite"></div>
+    </div>
+    <div class="socw rv"><img class="panda" src="img/panda-xl.webp" alt="">
+<div class="soc">
+      <h3>O escríbeme a mis redes:</h3>
+      <div class="sgrid" id="sgrid"></div>
+      <p class="handle" id="handle">Pasa el cursor por una red para ver el usuario.</p>
+      <p class="direct" id="direct"></p>
+    </div>
+    </div>
+  </div>
+</section>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/site.js"></script>
+<script src="js/i18n.js"></script>
+</body>
+</html>
