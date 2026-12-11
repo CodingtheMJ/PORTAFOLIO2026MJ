@@ -9,7 +9,9 @@ if(!lang)lang=/(^|;)mj-lang=en/.test(window.name)?'en':'es';
 const save=l=>{try{localStorage.setItem(KEY,l)}catch{}window.name='mj-lang='+l};
 
 const EN={
+'INICIO - MJGB':'HOME - MJGB','PERFIL - MJGB':'PROFILE - MJGB','PORTAFOLIO - MJGB':'PORTFOLIO - MJGB','TEATRO - MJGB':'THEATER - MJGB','DISEÑO - MJGB':'DESIGN - MJGB','AUDIOVISUAL - MJGB':'AUDIOVISUAL - MJGB','TECNOLOGÍA - MJGB':'TECHNOLOGY - MJGB','CONTACTO - MJGB':'CONTACT - MJGB',
 /* Navegación y generales */
+'INICIO - MJGB':'HOME - MJGB','PERFIL - MJGB':'PROFILE - MJGB','PORTAFOLIO - MJGB':'PORTFOLIO - MJGB','TEATRO - MJGB':'THEATER - MJGB','DISEÑO - MJGB':'DESIGN - MJGB','AUDIOVISUAL - MJGB':'AUDIOVISUAL - MJGB','TECNOLOGÍA - MJGB':'TECHNOLOGY - MJGB','CONTACTO - MJGB':'CONTACT - MJGB',
 'Volver':'Back','Cerrar':'Close','Anterior':'Previous','Siguiente':'Next','Foto anterior':'Previous photo','Foto siguiente':'Next photo',
 'Página anterior':'Previous page','Página siguiente':'Next page','Principal':'Main','Pieza ampliada':'Enlarged piece','Ampliar':'Enlarge',
 'Ver proyectos':'View projects','Proyecto':'Project','Mi rol':'My role','Ver en YouTube':'Watch on YouTube','Ver el código':'View the code',
